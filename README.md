@@ -21,8 +21,6 @@
 
 ## 开发资料
 
-- [在线协议文档](https://s.apifox.cn/d6a80573-c637-4be0-92c3-862a86abffa3)
-- [SDK 测试 App](https://www.pgyer.com/M0WYWw99)
 - [DOIT 另一款录音产品参考](https://github.com/doit-open-org/doit_record)
 - [协议实现](src/utils/protocol.js)
 - [BLE 会话实现](src/services/recorderBleSession.js)
@@ -384,4 +382,4 @@ npm test
 ## 联系方式
 
 - Email: `lihonggang@doit.am`
-- YouTube: [DOIT 产品演示](https://youtu.be/hPDQxNm4Gzo)
+- YouTube: https://www.youtube.com/shorts/N7wg270RqTY
