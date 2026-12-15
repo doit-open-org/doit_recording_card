@@ -380,6 +380,6 @@ npm test
 ```
 
 ## 联系方式
-
+- Shop:  https://www.doiting.com/product/recording-bean/
 - Email: `lihonggang@doit.am`
 - YouTube: https://www.youtube.com/shorts/N7wg270RqTY
